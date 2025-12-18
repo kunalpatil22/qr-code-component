@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: #d5e1ef;
+  line-height: 1.2;
+}
+
+.qr-code-component {
+  width: 320px;
+  background-color: #fff;
+  border-radius: 1rem;
+  margin: 10rem auto;
+  box-shadow: 0 0 32px rgba(0, 0, 0, 0.2);
+}
+
+.qr-code-component img {
+  width: 100%;
+  border-top-left-radius: inherit;
+  border-top-right-radius: inherit;
+}
+
+.qr-code-component div {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.qr-code-component h2 {
+  color: #1f314f;
+  margin-bottom: 1rem;
+}
+
+.qr-code-component p {
+  color: #68778d;
+}
+
+.attribution {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.8rem;
+}
