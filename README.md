@@ -20,8 +20,8 @@ This is my solution to the [QR code component challenge on Frontend Mentor](http
 
 ### Links
 
-- Solution URL:
-- Live Site URL:
+- Solution URL: [QR code component solution on Frontend Mentor](https://www.frontendmentor.io/solutions/card-component-with-well-rounded-corners-and-back-shadow-using-css-Ny8VvaOiEr)
+- Live Site URL: [QR code component live page on Netlify](https://my-qr-code-component-frontend-mentor.netlify.app/)
 
 ## My process
 
